@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "taiyi-cad-converter"
+version = "1.0.0"
+description = "太一 CAD 转换工具 - DWG/DXF 纯开源转换"
+readme = "README.md"
+license = {text = "MIT"}
+authors = [{name = "太一 AGI", email = "taiyi@openclaw.ai"}]
+keywords = ["cad", "dwg", "dxf", "converter", "opensource"]
+requires-python = ">=3.10"
+dependencies = ["ezdxf>=1.3.0"]
+
+[project.urls]
+Homepage = "https://github.com/nicola-king/taiyi-cad-converter"
+Repository = "https://github.com/nicola-king/taiyi-cad-converter"
